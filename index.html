@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fortuna - 개인정보처리방침 | Privacy Policy</title>
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-primary: #1e293b;
+      --text-secondary: #475569;
+      --accent: #0f172a;
+      --gold: #b48a3e;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-primary);
+      line-height: 1.7;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 28px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+
+    .brand-tag {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      padding: 8px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .intro {
+      color: var(--text-secondary);
+      margin-bottom: 28px;
+      font-size: 0.98rem;
+    }
+
+    section {
+      margin-bottom: 26px;
+    }
+
+    h2 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+      padding-left: 10px;
+      border-left: 3px solid var(--gold);
+    }
+
+    p, li {
+      font-size: 0.96rem;
+      color: var(--text-primary);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .info-box {
+      background: #f1f5f9;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-top: 8px;
+    }
+
+    .info-box p {
+      margin-bottom: 4px;
+      font-size: 0.94rem;
+    }
+
+    .info-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        padding: 24px 18px;
+      }
+      header {
+        flex-direction: column;
+      }
+      h1 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <div class="brand-tag">Montenero · Fortuna</div>
+        <h1 id="page-title">Fortuna 개인정보처리방침</h1>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" class="lang-btn active" id="btn-ko" onclick="setLang('ko')">한국어</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- 국문 콘텐츠 -->
+    <div id="content-ko">
+      <p class="intro">
+        <strong>Fortuna</strong>(이하 '앱')는 이용자의 개인정보를 중요시하며, 「개인정보 보호법」 및 Google Play 개발자 프로그램 정책을 준수합니다. 본 앱은 별도의 회원 가입이나 외부 서버 연동 없이 사용자의 기기 내부(로컬)에서만 동작하도록 설계되었습니다.
+      </p>
+
+      <section>
+        <h2>1. 수집 및 처리하는 개인정보 항목</h2>
+        <ul>
+          <li>본 앱은 이용자의 어떠한 개인정보도 외부 서버로 전송하거나 수집·저장하지 않습니다.</li>
+          <li>사주명리, 자미두수, 서양점성술 등 명식 및 차트 산출을 위해 이용자가 입력하는 정보(이름 또는 별칭, 생년월일시, 출생지, 성별 등)는 <strong>오직 이용자 본인의 기기 내부 메모리 및 로컬 저장소에서만 연산·보관</strong>됩니다.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. 개인정보의 처리 목적 및 보유·이용 기간</h2>
+        <ul>
+          <li><strong>처리 목적:</strong> 이용자 기기 내 사주·점성술 명식 산출 및 결과 조회 기능 제공</li>
+          <li><strong>보유 및 이용 기간:</strong> 개발자(운영자)는 이용자의 데이터를 수집하지 않으므로 별도로 보유하는 정보가 없습니다. 기기 내부에 저장된 입력 데이터는 이용자가 앱 내에서 직접 삭제하거나 앱을 제거(삭제)하는 즉시 영구 파기됩니다.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. 제3자 제공 및 외부 SDK 사용 안내</h2>
+        <ul>
+          <li>본 앱은 이용자의 개인정보를 제3자에게 제공하거나 위탁하지 않습니다.</li>
+          <li>본 앱은 광고 SDK(AdMob 등)나 외부 사용자 추적 분석 도구를 포함하고 있지 않습니다. 추후 광고 또는 분석 SDK 도입 시 본 방침을 개정하여 사전 공지합니다.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. 이용자의 권리와 행사 방법</h2>
+        <p>
+          이용자는 언제든지 앱 내 데이터 삭제 기능을 통해 입력한 생년월일시 등의 기록을 삭제할 수 있으며, 기기에서 앱을 삭제함으로써 모든 로컬 데이터를 완전히 제거할 수 있습니다.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. 개인정보 보호책임자 및 문의처</h2>
+        <p>앱 이용 중 발생하는 개인정보 보호 관련 문의 사항은 아래 연락처로 문의해 주시기 바랍니다.</p>
+        <div class="info-box">
+          <p><strong>앱 이름:</strong> Fortuna (com.montenero.fortuna)</p>
+          <p><strong>개발자(운영자):</strong> 윤근수 (Montenero)</p>
+          <p><strong>문의 이메일:</strong>
